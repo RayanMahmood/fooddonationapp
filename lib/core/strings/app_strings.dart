@@ -1,0 +1,44 @@
+abstract class AppStrings {
+  static const String appName = 'FoodShare';
+  static const String tagline = 'Share food. Share hope.';
+  static const String onboardingHeadline = 'Share food. Share hope.';
+  static const String onboardingSubtitle =
+      'Connect food, clothes, and essentials directly with verified NGOs & community volunteers near you.';
+  static const String getStarted = 'Get started';
+  static const String login = 'Log in';
+  static const String register = 'Create account';
+  static const String email = 'Email';
+  static const String password = 'Password';
+  static const String name = 'Full Name';
+  static const String role = 'Role';
+  static const String donor = 'Donor';
+  static const String ngo = 'NGO';
+  static const String volunteer = 'Volunteer';
+  static const String forgotPassword = 'Forgot password?';
+  static const String forgotPasswordTitle = 'Reset Password';
+  static const String sendResetLink = 'Send reset link';
+  static const String newPassword = 'New Password';
+  static const String resetPasswordBtn = 'Set New Password';
+  static const String backToLogin = 'Back to login';
+  static const String submitForReview = 'Submit for review';
+  static const String registrationNumber = 'Registration Number';
+  static const String uploadCert = 'Upload NGO Certificate';
+  static const String uploadCnic = 'Upload Head CNIC';
+  static const String pendingReview = 'Pending review';
+  static const String verified = 'Verified';
+  static const String rejected = 'Rejected';
+  static const String settings = 'Settings';
+  static const String language = 'Language';
+  static const String darkMode = 'Dark mode';
+  static const String largeText = 'Large text';
+  static const String notifications = 'Notifications';
+  static const String help = 'Help & Support';
+  static const String switchAccount = 'Switch account';
+  static const String resetDemoData = 'Reset demo data';
+  static const String logout = 'Log out';
+  static const String approveNgoDebug = 'Approve NGO (Debug)';
+  static const String noDataFound = 'No data available.';
+  static const String loading = 'Loading...';
+  static const String error = 'An error occurred. Please try again.';
+  static const String retry = 'Retry';
+}

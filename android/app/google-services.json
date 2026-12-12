@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1056871831856",
+    "project_id": "mysemesterpoject",
+    "storage_bucket": "mysemesterpoject.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1056871831856:android:6cee395a1a44f66cc310f5",
+        "android_client_info": {
+          "package_name": "com.example.foodshare"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCvXVINGlgXCMFai2aw5-DSqjai8ewNjJc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
