@@ -8,8 +8,8 @@ import 'user_model.dart';
 
 class AuthRepository {
   static const String _sessionKey = 'current_user_id';
-  final FirebaseAuth _firebaseAuth = FirebaseAuth.instance;
-  final FirebaseFirestore _firestore = FirebaseFirestore.instance;
+  FirebaseAuth get _firebaseAuth => FirebaseAuth.instance;
+  FirebaseFirestore get _firestore => FirebaseFirestore.instance;
 
   String _hashPassword(String password, String salt) {
     final bytes = utf8.encode(password + salt);
@@ -20,10 +20,12 @@ class AuthRepository {
     final prefs = await SharedPreferences.getInstance();
     final userId = prefs.getString(_sessionKey);
     if (userId == null) {
-      final fbUser = _firebaseAuth.currentUser;
-      if (fbUser != null) {
-        return getUserById(fbUser.uid);
-      }
+      try {
+        final fbUser = _firebaseAuth.currentUser;
+        if (fbUser != null) {
+          return await getUserById(fbUser.uid);
+        }
+      } catch (_) {}
       return null;
     }
     return getUserById(userId);
